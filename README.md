@@ -11,3 +11,7 @@ El trabajo consiste en transformar el modelo de datos desnormalizado en un esque
 - **Consultas, filtros y ordenamientos (`SELECT`, `WHERE`, `DISTINCT`, `ORDER BY`):** Recuperacion de registros con seleccion de columnas, alias (`AS`), valores unicos (`DISTINCT`), condiciones logicas (`AND`), busqueda por patrones (`LIKE`), comprobacion de nulos (`IS NOT NULL`) y ordenamiento ascendente (`ASC`) y descendente (`DESC`).
 - **Actualizacion y eliminacion de datos (`UPDATE`, `DELETE`):** Modificacion controlada de precios base por sector y montos totales de compra, y eliminacion puntual de registros en `Tickets` manteniendo la coherencia del modelo.
 
+
+
+
+<img width="304" height="92" alt="11" src="https://github.com/user-attachments/assets/33e2362c-5abe-4df2-8e99-c21485cf5704" />
